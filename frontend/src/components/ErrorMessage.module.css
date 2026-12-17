@@ -1,0 +1,25 @@
+.box {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 12px;
+}
+
+.text {
+  color: #ff8a8a;
+  font-weight: bold;
+}
+
+.button {
+  background: transparent;
+  color: white;
+  font-size: 16px;
+  font-family: inherit;
+  border: 2px solid white;
+  border-radius: 8px;
+  padding: 6px 14px;
+}
+
+.button:hover {
+  background: rgba(255, 255, 255, 0.2);
+}

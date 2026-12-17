@@ -1,0 +1,23 @@
+.image {
+  width: 100%;
+  border-radius: 10px;
+  margin-bottom: 15px;
+}
+
+.title {
+  font-size: 22px;
+  margin-bottom: 15px;
+}
+
+.link {
+  display: inline-block;
+  color: cyan;
+  text-decoration: none;
+  border: 1px solid cyan;
+  border-radius: 8px;
+  padding: 6px 12px;
+}
+
+.link:hover {
+  background: rgba(0, 255, 255, 0.15);
+}

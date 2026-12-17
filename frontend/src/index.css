@@ -1,0 +1,28 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html,
+body,
+#root {
+  min-height: 100%;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  color: white;
+  background-color: #1a1410;
+  cursor: url('/cursor.png') 0 0, auto;
+}
+
+a,
+button,
+summary {
+  cursor: url('/cursor.png') 0 0, pointer;
+}
+
+input {
+  font-family: inherit;
+}
